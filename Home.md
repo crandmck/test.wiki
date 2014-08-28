@@ -1,4 +1,4 @@
-<div style="border: 1px solid #D6D6D6; padding: 10px; margin: 10px; background-color: #FFFFE0;">
+<p style="border: 1px solid black; padding: 10px; margin: 10px; background-color: #FFFFE0;">
 <b>Related Information</b><br/>
 <img src="http://i.imgur.com/okkwlsT.png">
 Lorem ipsum dolor sit amet, consectetur adipiscing elit:
@@ -10,7 +10,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit:
 <li><a href="http://www.strongloop.com">Excepteur sint occaecat cupidatat</a> non proident.
 </li>
 </ul>
-</div>
+</p>
 
 <div style="">
 Note
