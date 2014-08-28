@@ -12,12 +12,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit:
 </ul>
 </p>
 
-<div style="">
+
 Note
 ![Imgur](http://i.imgur.com/VVdKrot.png)
-</div>
 
-<div style="">
+
 Warning
 ![Imgur](http://i.imgur.com/c4MXIM9.png)
-</div>
