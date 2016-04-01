@@ -12,6 +12,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit:
 </ul>
 </p>
 
+## Test link
+
+[[Test page]]
+
+## Notes and stuff
 
 Note
 ![Imgur](http://i.imgur.com/VVdKrot.png)
